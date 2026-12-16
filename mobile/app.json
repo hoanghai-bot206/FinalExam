@@ -1,0 +1,29 @@
+
+{
+  "expo": {
+    "name": "Auto Care",
+    "slug": "autocare",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/app-icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.autocare.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#14243a",
+        "foregroundImage": "./assets/app-icon.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "6933b84f-6105-4b9e-8da4-b0331c90fed7"
+      }
+    }
+  }
+}

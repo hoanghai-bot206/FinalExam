@@ -287,36 +287,35 @@ Bổ sung ảnh chụp màn hình thực tế sau khi triển khai/chạy ứng 
 
 - Website trang chủ.
 
-![alt text]({83096EEB-5552-4B76-AB99-13ADA579358A}.png)
+<img width="1912" height="970" alt="image" src="https://github.com/user-attachments/assets/855f34b0-71c6-4f6d-81f5-56eab0f8a39d" />
 
 - Website trang dịch vụ và đặt lịch.
+- 
+<img width="1920" height="970" alt="image" src="https://github.com/user-attachments/assets/9cd4fd1e-f1b5-4c80-86de-54e7c00f8dce" />
 
-![alt text]({14824F5E-0A7A-4B7E-A7A3-709D28E368D9}.png)
-
-![alt text]({42F1DB9C-5669-429E-AB15-8B662775DED1}.png)
+<img width="1898" height="962" alt="image" src="https://github.com/user-attachments/assets/34cf01b3-9e52-4c40-86f1-7517ce003ed8" />
 
 - Website khu vực quản trị/Dashboard.
 
 Khách Hàng
 
-![alt text]({3CC4DA78-2DB7-45EE-9BB2-BB8B1ABFEA20}.png)
+<img width="1920" height="974" alt="image" src="https://github.com/user-attachments/assets/f3b347f2-827f-46af-a0ba-3acf94ddba88" />
 
 Admin
 
-![alt text]({B7A9DFA2-1600-4BFA-BC20-A0945FCC882E}.png)
+<img width="1920" height="964" alt="image" src="https://github.com/user-attachments/assets/4364f3b1-fac1-42cf-8206-c944714287f7" />
 
 - Mobile App màn hình khách hàng.
 
-![alt text](image.png)
+<img width="1080" height="2220" alt="image" src="https://github.com/user-attachments/assets/c06cf367-550b-45dc-9915-9a98af6d9b40" />
 
 - Mobile App màn hình quản trị.
 
-![alt text](image-1.png)
+<img width="893" height="1835" alt="image" src="https://github.com/user-attachments/assets/4ea923c6-9579-4282-95c0-15908161c6eb" />
 
 - Mobile App lỗi mạng
 
-![alt text](image-2.png)
-
+<img width="893" height="1835" alt="image" src="https://github.com/user-attachments/assets/931a4d1f-2a73-454a-a5d2-c8382088359f" />
 
 ## 11. Kiểm thử API bằng Postman
 

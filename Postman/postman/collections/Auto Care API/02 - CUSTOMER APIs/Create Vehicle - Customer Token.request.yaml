@@ -1,0 +1,28 @@
+$kind: http-request
+description: Customer Token. Tạo xe mới cho tài khoản đang đăng nhập. Đổi biển số nếu bị trùng.
+url: "{{baseUrl}}/api/vehicles"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "brand": "Toyota",
+      "model": "Vios",
+      "licensePlate": "79A-12345",
+      "color": "White",
+      "year": 2024
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Vehicle created successfully', function () {
+          pm.response.to.have.status(201);
+      });
+      const data = pm.response.json();
+      if (data.vehicle && data.vehicle._id) {
+          pm.collectionVariables.set('vehicleId', data.vehicle._id);
+      }
+    language: text/javascript
+order: 4000

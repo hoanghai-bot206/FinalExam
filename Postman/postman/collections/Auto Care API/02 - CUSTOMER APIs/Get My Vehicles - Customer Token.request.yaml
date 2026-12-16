@@ -1,0 +1,19 @@
+$kind: http-request
+description: Customer Token. Lấy danh sách xe của khách hàng.
+url: "{{baseUrl}}/api/vehicles/my"
+method: GET
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Status code is 200', function () {
+          pm.response.to.have.status(200);
+      });
+      const data = pm.response.json();
+      if (data.vehicles && data.vehicles.length > 0) {
+          pm.collectionVariables.set('vehicleId', data.vehicles[0]._id);
+      }
+      pm.test('Vehicle list exists', function () {
+          pm.expect(data).to.have.property('vehicles');
+      });
+    language: text/javascript
+order: 3000

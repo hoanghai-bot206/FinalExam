@@ -1,0 +1,30 @@
+$kind: http-request
+name: Login Admin - Public / No Auth
+description: Public / No Auth. Đăng nhập tài khoản Admin.
+url: "{{baseUrl}}/api/auth/login"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "email": "YOUR_ADMIN_EMAIL",
+      "password": "YOUR_ADMIN_PASSWORD"
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Status code is 200', function () {
+          pm.response.to.have.status(200);
+      });
+      const data = pm.response.json();
+      pm.test('Login response is successful', function () {
+          pm.expect(data.success).to.not.eql(false);
+      });
+      if (data.token) {
+          pm.collectionVariables.set('adminToken', data.token);
+          pm.collectionVariables.set('activeToken', data.token);
+      }
+    language: text/javascript
+order: 1000
